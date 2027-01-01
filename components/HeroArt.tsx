@@ -3,7 +3,7 @@ export function HeroArt() {
     <div
       className="relative h-full min-h-[320px] overflow-hidden rounded-[2rem] bg-navy lg:min-h-[520px]"
       role="img"
-      aria-label="Illustrated junior golf scene with fairway, lotus, and Priya Golf colors"
+      aria-label="Illustrated junior golf scene with fairway, lotus, and Petite Pelican colors"
     >
       <svg viewBox="0 0 640 640" className="h-full w-full" aria-hidden="true">
         <defs>
@@ -45,7 +45,7 @@ export function HeroArt() {
       </svg>
       <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/35 to-transparent p-5">
         <p className="font-sans text-xs font-semibold tracking-[0.22em] text-cream">
-          LOUISIANA ROOTS · JUNIOR GIRLS GOLF
+          SOUTH LOUISIANA · JUNIOR GIRLS GOLF
         </p>
       </div>
     </div>

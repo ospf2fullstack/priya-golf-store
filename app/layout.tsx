@@ -18,15 +18,16 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  title: "Priya Golf | Junior Girls Golf Apparel",
+  title: "Petite Pelican | Junior Girls Golf Apparel",
   description:
-    "Golf clothes that tell your story. Sample Shopify-style storefront for Priya Golf junior girls golf apparel.",
-  applicationName: "Priya Golf",
+    "Golf clothes that tell your story. Sample Shopify-style storefront for Petite Pelican junior girls golf apparel.",
+  applicationName: "Petite Pelican",
   keywords: [
-    "Priya Golf",
+    "Petite Pelican",
     "junior golf apparel",
     "girls golf clothes",
     "junior golf bags",
+    "South Louisiana golf",
   ],
 };
 

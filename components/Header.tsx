@@ -45,10 +45,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-navy/8 bg-cream/95 backdrop-blur">
       <div className="bg-pink px-4 py-2 text-center text-[12px] font-medium tracking-wide text-white">
-        Free shipping on orders $75+ &nbsp;|&nbsp; Designed for junior girls who love the game
+        Free shipping on orders $75+ &nbsp;|&nbsp; Junior golf from South Louisiana
       </div>
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 lg:px-6">
-        <a href="#top" className="shrink-0" aria-label="Priya Golf home">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-4 lg:px-6">
+        <a href="#top" className="min-w-0" aria-label="Petite Pelican home">
           <Logo />
         </a>
 

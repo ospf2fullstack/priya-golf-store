@@ -7,8 +7,8 @@ export function Footer() {
         <div className="lg:col-span-2">
           <Logo inverted />
           <p className="mt-4 max-w-sm text-sm leading-6 text-cream/80">
-            Junior girls golf apparel with Louisiana roots. Golf clothes that
-            tell your story.
+            Junior girls golf apparel with South Louisiana roots. Golf clothes
+            that tell your story.
           </p>
         </div>
         <div>
@@ -45,7 +45,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs tracking-wide text-cream/60">
-        © 2026 Priya Golf. Sample storefront.
+        © 2026 Petite Pelican. Sample storefront.
       </div>
     </footer>
   );

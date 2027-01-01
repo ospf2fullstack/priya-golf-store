@@ -21,9 +21,9 @@ export function LogoMark({
       className={className}
       viewBox="0 0 88 108"
       role="img"
-      aria-label="Priya Golf P monogram with golf ball, tee, and lotus"
+      aria-label="Petite Pelican P monogram with golf ball, tee, and lotus"
     >
-      <title>Priya Golf</title>
+      <title>Petite Pelican</title>
       <path
         fill={fill}
         d="M16 6h26.2C59.4 6 72 16.2 72 31.4 72 46.4 59.6 56.6 42.4 56.6H30.6V84H16V6Zm14.6 13.4v23.4h11.2c8.6 0 14-4.8 14-11.7 0-7-5.4-11.7-14.2-11.7H30.6Z"
@@ -61,11 +61,11 @@ export function Logo({
       {showWordmark ? (
         <span className="flex flex-col leading-none">
           <span
-            className={`font-sans text-[15px] font-semibold tracking-[0.18em] ${
+            className={`font-sans text-[12px] font-semibold tracking-[0.1em] sm:text-[15px] sm:tracking-[0.14em] ${
               inverted ? "text-cream" : "text-navy"
             }`}
           >
-            PRIYA GOLF
+            PETITE PELICAN
           </span>
           <span
             className={`mt-1 font-sans text-[10px] font-medium tracking-[0.28em] ${

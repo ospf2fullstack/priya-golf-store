@@ -137,7 +137,7 @@ export function ProductArt({ product }: { product: Product }) {
     <div
       className="aspect-[4/5] overflow-hidden bg-[#F3EEE6]"
       role="img"
-      aria-label={`${product.name} illustrated in Priya Golf colors`}
+      aria-label={`${product.name} illustrated in Petite Pelican colors`}
     >
       <Art product={product} />
     </div>
