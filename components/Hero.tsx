@@ -1,4 +1,4 @@
-import { HeroArt } from "@/components/HeroArt";
+import Image from "next/image";
 
 const badges = [
   { label: "Performance Fabrics", icon: "leaf" },
@@ -8,51 +8,75 @@ const badges = [
 
 export function Hero() {
   return (
-    <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-10 lg:grid-cols-[1.05fr_0.95fr] lg:px-6 lg:py-16">
-      <div>
-        <p className="text-xs font-semibold tracking-[0.28em] text-pink uppercase">
-          Confidence. Style. Swing.
-        </p>
-        <h1 className="mt-4 font-serif text-4xl leading-[1.08] text-navy sm:text-5xl lg:text-6xl">
-          Golf Style
-          <br />
-          Made for Her
-          <span className="ml-2 inline-block align-middle text-pink" aria-hidden="true">
-            ♡
-          </span>
-        </h1>
-        <p className="mt-5 max-w-md text-base leading-7 text-muted sm:text-lg">
-          Premium performance wear for junior girls who play with confidence.
-          Golf clothes that tell your story.
-        </p>
-        <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-          <a
-            href="#new-arrivals"
-            className="inline-flex h-12 items-center justify-center rounded-md bg-pink px-6 text-sm font-semibold tracking-[0.12em] text-white uppercase transition hover:bg-[#d01758]"
-          >
-            Shop New Arrivals
-          </a>
-          <a
-            href="#apparel"
-            className="inline-flex h-12 items-center justify-center rounded-md border border-navy/20 bg-white px-6 text-sm font-semibold tracking-[0.12em] text-navy uppercase transition hover:border-navy"
-          >
-            Explore Collection →
-          </a>
-        </div>
-        <ul className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-6">
-          {badges.map((badge) => (
-            <li key={badge.label} className="flex items-center gap-2 text-sm text-navy">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-pink/10 text-pink">
-                {badge.icon === "leaf" ? <LeafIcon /> : null}
-                {badge.icon === "shield" ? <ShieldIcon /> : null}
-                {badge.icon === "heart" ? <HeartMini /> : null}
-              </span>
-              {badge.label}
-            </li>
-          ))}
-        </ul>
+    <section className="relative overflow-hidden">
+      <div className="absolute inset-0 hidden lg:block">
+        <Image
+          src="/images/hero.jpg"
+          alt="Junior golfer in a floral Petite Pelican dress lining up a putt on a South Louisiana course at golden hour"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[78%_center]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/80 to-transparent" />
       </div>
-      <HeroArt />
+
+      <div className="relative mx-auto max-w-6xl px-4 py-10 lg:flex lg:min-h-[640px] lg:items-center lg:px-6 lg:py-16">
+        <div className="max-w-xl">
+          <p className="text-xs font-semibold tracking-[0.28em] text-pink uppercase">
+            Confidence. Style. Swing.
+          </p>
+          <h1 className="mt-4 font-serif text-4xl leading-[1.08] text-navy sm:text-5xl lg:text-6xl">
+            Golf Style
+            <br />
+            Made for Her
+            <span className="ml-2 inline-block align-middle text-pink" aria-hidden="true">
+              ♡
+            </span>
+          </h1>
+          <p className="mt-5 max-w-md text-base leading-7 text-muted sm:text-lg">
+            Premium performance wear for junior girls who play with confidence.
+            Golf clothes that tell your story.
+          </p>
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="#new-arrivals"
+              className="inline-flex h-12 items-center justify-center rounded-md bg-pink px-6 text-sm font-semibold tracking-[0.12em] text-white uppercase transition hover:bg-[#d01758]"
+            >
+              Shop New Arrivals
+            </a>
+            <a
+              href="#apparel"
+              className="inline-flex h-12 items-center justify-center rounded-md border border-navy/20 bg-white px-6 text-sm font-semibold tracking-[0.12em] text-navy uppercase transition hover:border-navy"
+            >
+              Explore Collection →
+            </a>
+          </div>
+          <ul className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-6">
+            {badges.map((badge) => (
+              <li key={badge.label} className="flex items-center gap-2 text-sm text-navy">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-pink/10 text-pink">
+                  {badge.icon === "leaf" ? <LeafIcon /> : null}
+                  {badge.icon === "shield" ? <ShieldIcon /> : null}
+                  {badge.icon === "heart" ? <HeartMini /> : null}
+                </span>
+                {badge.label}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div className="relative aspect-[16/10] w-full bg-[#FAF7F2] lg:hidden">
+        <Image
+          src="/images/hero.jpg"
+          alt="Junior golfer in a floral Petite Pelican dress lining up a putt on a South Louisiana course at golden hour"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[82%_center]"
+        />
+      </div>
     </section>
   );
 }

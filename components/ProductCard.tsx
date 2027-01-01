@@ -1,6 +1,6 @@
 "use client";
 
-import { ProductArt } from "@/components/ProductArt";
+import Image from "next/image";
 import { useCart } from "@/components/CartProvider";
 import { formatPrice, type Product } from "@/lib/products";
 
@@ -9,8 +9,14 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-navy/8 bg-white shadow-[0_8px_24px_rgba(10,37,64,0.04)]">
-      <div className="relative">
-        <ProductArt product={product} />
+      <div className="relative aspect-square bg-[#FAF7F2]">
+        <Image
+          src={product.image}
+          alt={product.alt}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+          className="object-contain"
+        />
         {product.badge ? (
           <span className="absolute left-3 top-3 rounded-full bg-navy px-2.5 py-1 text-[10px] font-semibold tracking-[0.12em] text-cream uppercase">
             {product.badge}
@@ -29,7 +35,7 @@ export function ProductCard({ product }: { product: Product }) {
           ))}
         </div>
         <div>
-          <h3 className="font-sans text-base font-semibold text-navy">{product.name}</h3>
+          <h3 className="min-h-[3rem] font-sans text-base font-semibold text-navy">{product.name}</h3>
           <p className="mt-1 text-sm text-muted">{product.category}</p>
           <p className="mt-2 text-base font-semibold text-navy">{formatPrice(product.price)}</p>
         </div>

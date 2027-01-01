@@ -2,7 +2,7 @@
 
 Sample e-commerce storefront for **Petite Pelican** junior golf apparel, built to look and feel like Shopify, using the Petite Pelican style guide as the design foundation.
 
-This is a visual starting point: a polished homepage with navigation, hero, value props, and placeholder products. It is not a working store.
+This is a visual starting point: a polished homepage with navigation, hero, value props, and a product grid. It is not a working store.
 
 - Repository: [https://github.com/ospf2fullstack/petite-pelican-store](https://github.com/ospf2fullstack/petite-pelican-store)
 - Live site: [https://petite-pelican-store.vercel.app](https://petite-pelican-store.vercel.app)
@@ -60,8 +60,8 @@ npm start
 ```
 app/                  App Router pages, layout, global styles, favicon
 components/           Header, hero, product grid, footer, logo, cart
-lib/products.ts       Placeholder catalog
-public/               Static assets
+lib/products.ts       Catalog data
+public/images/        Product and hero photography
 ```
 
 ## Deploy
@@ -72,7 +72,6 @@ Production deploys from `main` to [https://petite-pelican-store.vercel.app](http
 
 ## Next steps
 
-- Replace illustrated placeholders with real product photography
 - Add collection, product, and cart pages
 - Connect the Shopify Storefront API for a headless catalog, cart, and checkout
 - Add real search, account, and wishlist flows
